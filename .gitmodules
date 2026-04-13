@@ -1,0 +1,3 @@
+[submodule "Assets/Hotpot"]
+	path = Assets/Hotpot
+	url = git@gitlab.ikameglobal.com:ikame-game/assets3d/hotpot-3dassets.git
